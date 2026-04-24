@@ -1,0 +1,17 @@
+.tech-stack {
+	margin-block-start: 8rem;
+	padding-left: 8rem;
+
+	> li {
+		margin-block-end: 12rem;
+		font-size: 10rem;
+		font-weight: bold;
+
+		.tags {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 4rem;
+			margin-block-start: 6rem;
+		}
+	}
+}

@@ -1,0 +1,58 @@
+.sidebar {
+	width: 35%;
+	background: var(--color-dark);
+	color: var(--color-white);
+	padding: var(--space-lg);
+	flex-shrink: 0;
+	gap: var(--space-xl);
+
+	h2 {
+		line-height: 1;
+	}
+
+	.photo {
+		display: flex;
+		justify-content: center;
+		margin: 24rem 0;
+
+		.avatar {
+			border-radius: 50%;
+			border: 2.5px solid var(--color-white);
+			background: var(--color-dark-secondary);
+			object-fit: cover;
+			width: 140rem;
+			height: 140rem;
+		}
+	}
+
+	.section {
+		margin-top: 24rem;
+		margin-bottom: 12rem;
+		padding-inline: 12rem;
+	}
+
+	.text {
+		font-size: 11rem;
+		color: var(--color-text-muted);
+		font-weight: 400;
+		text-align: center;
+		margin: 6rem 0;
+		text-wrap: balance;
+
+		&.left {
+			text-align: left;
+		}
+	}
+
+	&.empty {
+		padding: 0;
+		gap: 0;
+	}
+
+	.badge {
+		background: var(--color-white);
+		color: var(--color-dark);
+		padding: 3rem 4rem;
+		border-radius: 6rem;
+	}
+}

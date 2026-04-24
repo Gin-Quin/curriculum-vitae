@@ -1,0 +1,9 @@
+.skill-list {
+	padding: 8rem;
+	padding-bottom: 0;
+
+	> * {
+		margin-block-start: 4rem;
+		font-size: 10rem;
+	}
+}

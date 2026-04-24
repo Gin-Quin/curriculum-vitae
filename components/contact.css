@@ -1,0 +1,22 @@
+.contact-list {
+	> * {
+		display: flex;
+		align-items: center;
+		gap: 6rem;
+		margin: 6rem 0;
+		font-size: 11rem;
+		color: var(--color-text-muted);
+
+		text-decoration: none;
+		transition: color 0.2s;
+
+		&:hover {
+			color: var(--color-white);
+		}
+
+		.icon {
+			width: 16rem;
+			height: 16rem;
+		}
+	}
+}

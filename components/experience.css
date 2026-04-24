@@ -1,0 +1,48 @@
+.experience {
+	margin-block: 20rem;
+
+	> .contents {
+		display: block;
+	}
+
+	> .contents > h3 {
+		font-size: 15rem;
+		font-weight: bold;
+	}
+
+	> .contents > .header {
+		display: flex;
+		gap: 8rem;
+		align-items: center;
+		margin-block: 8rem 6rem;
+
+		> .title {
+			font-size: 14rem;
+			font-weight: bold;
+		}
+	}
+
+	> .contents > .description {
+		font-size: 9rem;
+		margin-block: 6rem 8rem;
+	}
+
+	.tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 4rem;
+		margin-block: 8rem;
+	}
+
+	> .contents > .bullets {
+		font-size: 10rem;
+
+		> li {
+			margin-block: 4rem;
+
+			.tags {
+				margin-block-start: 6rem;
+			}
+		}
+	}
+}

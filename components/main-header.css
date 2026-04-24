@@ -1,0 +1,22 @@
+.main-header {
+	background: var(--color-dark);
+	color: var(--color-white);
+	margin-top: 24rem;
+	padding: 16rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+	.name {
+		font-size: 36rem;
+		font-weight: 1000;
+		font-variant-caps: small-caps;
+	}
+
+	.title {
+		font-size: 14rem;
+		font-weight: 400;
+		color: var(--color-text-muted);
+		letter-spacing: 0.3px;
+	}
+}

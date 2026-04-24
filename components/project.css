@@ -1,0 +1,29 @@
+.project {
+	display: flex;
+	flex-direction: column;
+	gap: 8rem;
+	margin-block: 16rem 4rem;
+
+	.header {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 6rem;
+	}
+
+	.name {
+		font-size: 12rem;
+		font-weight: 700;
+		color: var(--color-white);
+	}
+
+	.description {
+		color: var(--color-text-muted);
+		line-height: 1.45;
+		text-align: left;
+	}
+
+	@media print {
+		break-inside: avoid;
+	}
+}

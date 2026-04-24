@@ -1,0 +1,45 @@
+.page-header {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-sm);
+	padding: var(--space-sm) 0;
+	margin-bottom: var(--space-md);
+	font-size: 6pt;
+	color: var(--color-body-secondary);
+	letter-spacing: 0.3px;
+	border-bottom: 1px solid var(--color-line);
+
+	.name {
+		font-weight: 600;
+		color: var(--color-dark);
+	}
+
+	.separator {
+		display: flex;
+		align-items: center;
+		gap: 3px;
+		color: var(--color-line);
+
+		&::before,
+		&::after {
+			content: "";
+			display: block;
+			width: 16px;
+			height: 1px;
+			background: var(--color-line);
+		}
+
+		.dot {
+			width: 4px;
+			height: 4px;
+			background: var(--color-body-secondary);
+			border-radius: 50%;
+			display: block;
+		}
+	}
+
+	.role {
+		font-weight: 400;
+	}
+}

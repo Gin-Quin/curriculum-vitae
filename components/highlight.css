@@ -1,0 +1,46 @@
+.highlight {
+	--color: var(--color-accent-teal);
+	position: relative;
+	isolation: isolate;
+	color: var(--color-white);
+	font-weight: bold;
+	line-height: 1;
+
+	&::before {
+		content: "";
+		z-index: -1;
+		position: absolute;
+		bottom: -0.055em;
+		left: -0.1em;
+		right: -0.1em;
+		height: 5rem;
+		background: var(--color);
+		border-radius: 9999px;
+	}
+
+	&.large {
+		&::before {
+			height: 8rem;
+		}
+	}
+
+	&.blue {
+		--color: var(--color-accent-blue);
+	}
+
+	&.green {
+		--color: var(--color-accent-green);
+	}
+
+	&.red {
+		--color: var(--color-accent-red);
+	}
+
+	&.teal {
+		--color: var(--color-accent-teal);
+	}
+
+	&.pink {
+		--color: var(--color-accent-pink);
+	}
+}

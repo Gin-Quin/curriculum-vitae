@@ -1,0 +1,11 @@
+.diploma {
+	display: flex;
+	align-items: center;
+	flex-direction: row;
+	gap: 6rem;
+	margin: 6rem 0;
+
+	.name {
+		color: var(--color-text-muted);
+	}
+}
